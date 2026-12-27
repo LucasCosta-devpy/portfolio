@@ -1,8 +1,8 @@
 # Portfólio — Lucas dos Santos Costa
 
-Portfólio interativo + currículo profissional de um **Desenvolvedor Back-End** (Go · Python), com
-foco em sistemas orientados a eventos, integrações de alta escala, mensageria, observabilidade e
-reconhecimento facial em tempo real.
+Portfólio interativo + currículo profissional de um **Desenvolvedor de Software** (back end e integrações, Go · Python), com foco em sistemas orientados a eventos, mensageria e observabilidade.
+
+> **Todos os projetos exibidos são fictícios e ilustrativos**, criados como estudo de arquitetura. Nenhum representa cliente, empregador, produto interno ou sistema real.
 
 > Feito em **HTML + CSS + JavaScript puro** — sem frameworks, sem dependências externas, sem build.
 > Funciona só abrindo o arquivo no navegador ou hospedando no GitHub Pages.
@@ -11,7 +11,7 @@ reconhecimento facial em tempo real.
 
 | Arquivo          | O que é                                                                 |
 |------------------|-------------------------------------------------------------------------|
-| `index.html`     | Portfólio interativo (hero animado, pipeline VisionFlow clicável, stack, projetos com filtro, frentes de atuação, método de entrega com diagrama de Git flow, clientes, trajetória, contato, tema claro/escuro). |
+| `index.html`     | Portfólio interativo (hero animado, pipeline fictício clicável, stack, projetos fictícios com filtro, frentes de estudo, método de entrega com diagrama de Git flow, trajetória, contato, tema claro/escuro). |
 | `curriculo.html` | Currículo profissional em página A4, com botão **Baixar PDF**.          |
 | `i18n.js`        | Idiomas do site (PT · EN · ES): motor de tradução + dicionário. Usado pelas duas páginas. |
 | `README.md`      | Este arquivo.                                                            |
@@ -40,16 +40,15 @@ de impressão — escolha **“Salvar como PDF”**.
 
 ## Como editar
 
-Todo o conteúdo dinâmico do portfólio (projetos, clientes, stack, timeline, estágios do pipeline)
+Todo o conteúdo dinâmico do portfólio (projetos fictícios, stack, timeline, estágios do pipeline)
 está em **arrays JavaScript no fim do `index.html`** — fáceis de achar e alterar. Por exemplo, para
 adicionar um projeto, é só acrescentar um objeto no array `projects`.
 
 - **Adicionar/editar projetos:** array `projects` em `index.html`.
-- **Editar o pipeline VisionFlow:** array `stages` em `index.html`.
+- **Editar o pipeline fictício:** array `stages` em `index.html`.
 - **Traduções:** veja a seção "Idiomas" abaixo (arquivo `i18n.js`).
 - **Frentes de atuação:** array `areas` (cada item vira uma linha do quadro "atuação").
 - **Método de entrega:** arrays `gitSteps` (etapas do caminho do código) e `practices` (cards de práticas). O diagrama de branches é um `<svg class="gf">` direto no HTML, dentro de `#metodo`.
-- **Clientes:** array `clients`.
 - **Experiência (portfólio):** array `tl`.
 - **Currículo:** o conteúdo é HTML direto em `curriculo.html`.
 - **Cores/tema:** bloco `:root { ... }` no topo do `<style>` de cada arquivo.
@@ -66,7 +65,7 @@ O texto em **português fica no próprio HTML/JS** (é a fonte da verdade). As t
 - **Texto que não muda** (nome de tecnologia, marca): pode ficar fora do `ROWS`, ou entrar só com o português: `['Redis']`.
 - **Parágrafos com negrito/link** dentro do HTML precisam do atributo `data-i18n` no elemento
   (`<p data-i18n>`); a chave é o HTML interno do parágrafo.
-- **Conteúdo montado por JS** (projetos, atuação, método, clientes, trajetória) passa por `T('texto')` no
+- **Conteúdo montado por JS** (projetos, atuação, método, trajetória) passa por `T('texto')` no
   `index.html` e é redesenhado ao trocar de idioma.
 - **Descobrir o que falta traduzir:** abra o site no idioma desejado e rode `I18N.missing()` no console
   do navegador. O que aparecer e não for nome técnico é tradução pendente.
@@ -75,7 +74,7 @@ O texto em **português fica no próprio HTML/JS** (é a fonte da verdade). As t
 
 ### (Opcional) Adicionar as imagens dos diagramas
 
-Se quiser exibir os diagramas de arquitetura (VisionFlow / VisionHub) como imagem, crie uma pasta
+Se quiser exibir diagramas de arquitetura fictícios como imagem, crie uma pasta
 `assets/img/` e coloque os PNGs lá — depois adicione um `<img>` no card correspondente.
 
 ---
