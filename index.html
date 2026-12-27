@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Lucas Costa — Desenvolvedor de Software</title>
-<meta name="description" data-i18n-attr="content" content="Portfólio de Lucas dos Santos Costa — desenvolvedor de software especializado em back end, integrações, sistemas orientados a eventos, mensageria e observabilidade (Go + Python). Projetos exibidos são fictícios e ilustrativos." />
+<meta name="description" data-i18n-attr="content" content="Portfólio de Lucas dos Santos Costa — desenvolvedor de software especializado em back end, integrações, sistemas orientados a eventos, mensageria e observabilidade (Go + Python). Arquiteturas baseadas em experiência real de produção, anonimizadas por confidencialidade." />
 <style>
 /* ============================================================
    TOKENS — telemetry console
@@ -428,6 +428,7 @@ section{padding:64px 0;position:relative}
 .card .bul li::before{content:"▸";position:absolute;left:0;top:0;color:var(--accent);font-size:.82rem}
 .card .bul li b{color:var(--ink-strong);font-weight:650}
 .card .bul li code{font-family:var(--mono);font-size:.84rem;color:var(--accent);background:var(--panel-2);border:1px solid var(--line-soft);border-radius:5px;padding:1px 5px}
+.proj-link{margin:10px 0 0}.proj-link a{color:var(--accent);font-family:var(--mono);font-size:13px}
 .proj-note{font-family:var(--mono);color:var(--muted-2);font-size:12.5px;margin-top:20px;line-height:1.6}
 
 /* flagship interactive pipeline */
@@ -627,18 +628,19 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
-        <div class="status"><span class="pulse"></span> Desenvolvedor de Software · back end e integrações · RS — Brasil</div>
+        <div class="status"><span class="pulse"></span> Back End Pleno 2 · responsável técnico por entregas críticas · RS — Brasil</div>
         <h1>Lucas dos<br>Santos <span class="grad">Costa</span></h1>
         <div class="role-line" id="roleLine"><span id="roleText" data-i18n-skip></span><span class="caret">▋</span></div>
         <p class="lede" data-i18n>
-          Estudo e construo <b>sistemas orientados a eventos</b> e <b>integrações</b> em <b>Go</b> e
+          Projeto e construo <b>sistemas orientados a eventos</b> e <b>integrações</b> em <b>Go</b> e
           <b>Python</b>, com mensageria, observabilidade fim a fim e arquiteturas de processamento em
-          tempo real. Os projetos exibidos aqui são <b>fictícios e ilustrativos</b>, criados para demonstrar capacidade técnica.
+          tempo real — do desenho à sustentação, como responsável técnico por entregas críticas.
         </p>
         <div class="cta-row">
           <a href="#projetos" class="btn btn-primary">Ver projetos ↓</a>
           <a href="curriculo.html" class="btn btn-ghost">Currículo / PDF</a>
           <a href="#contato" class="btn btn-ghost">Contato</a>
+          <a href="https://github.com/LucasCosta-devpy" class="btn btn-ghost" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
 
@@ -685,9 +687,9 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
     <!-- stats -->
     <div class="stats reveal" style="margin-top:22px">
       <div class="stat"><div class="num" data-count="8" data-suffix="+">0</div><div class="lab">anos de experiência</div></div>
-      <div class="stat"><div class="num">3</div><div class="lab">idiomas neste portfólio</div></div>
+      <div class="stat"><div class="num">RT</div><div class="lab">responsável técnico por entregas críticas</div></div>
       <div class="stat"><div class="num">Go<span class="plus">+</span>Py</div><div class="lab">stack principal</div></div>
-      <div class="stat"><div class="num">100<span class="plus">%</span></div><div class="lab">projetos fictícios ilustrativos</div></div>
+      <div class="stat"><div class="num">EV</div><div class="lab">arquiteturas orientadas a eventos</div></div>
     </div>
   </div>
 </header>
@@ -719,7 +721,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
       </div>
       <div class="about-card reveal">
         <div class="row"><span class="k">função</span><span class="v">Desenvolvedor de Software · Back End Pleno 2</span></div>
-        <div class="row"><span class="k">atuação</span><span class="v">Tech lead em entregas críticas · DevOps · Docker</span></div>
+        <div class="row"><span class="k">atuação</span><span class="v">Responsável técnico por entregas críticas · DevOps · Docker</span></div>
         <div class="row"><span class="k">linguagens</span><span class="v">Go · Python · TS</span></div>
         <div class="row"><span class="k">dados</span><span class="v">PostgreSQL · MongoDB · Redis</span></div>
         <div class="row"><span class="k">mensageria</span><span class="v">RabbitMQ · MQTT</span></div>
@@ -736,7 +738,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
     <div class="sec-head reveal">
       <div class="eyebrow">stack</div>
       <h2>Ferramentas do meu repertório técnico.</h2>
-      <p>Selecionadas pela necessidade de cada arquitetura — não por moda. Use as abas para ir direto ao grupo que interessa.</p>
+      <p>Núcleo principal primeiro; o resto agrupado por profundidade de uso — não por moda. Use as abas para ir direto ao grupo que interessa.</p>
     </div>
 
     <div class="filters reveal" id="stackTabs">
@@ -757,20 +759,17 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg>linguagens</h3>
         <div class="chips">
           <span class="chip">Go <span class="lv">principal</span></span>
-          <span class="chip">Python <span class="lv">avançado</span></span>
-          <span class="chip">TypeScript</span>
-          <span class="chip">JavaScript</span>
-          <span class="chip">HTML/CSS</span>
-          <span class="chip">SQL</span>
-          <span class="chip">VBA</span>
-          <span class="chip">ABAP</span>
-          <span class="chip">DAX</span>
-        </div>
+          <span class="chip">Python <span class="lv">principal</span></span>
+          <span class="chip">TypeScript <span class="lv">uso frequente</span></span>
+          <span class="chip">JavaScript <span class="lv">uso frequente</span></span>
+          <span class="chip">HTML/CSS <span class="lv">conhecimento</span></span>
+          <span class="chip">SQL <span class="lv">uso frequente</span></span>
+                  </div>
       </div>
       <div class="stack-card reveal" data-cat="msg">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>mensageria &amp; tempo real</h3>
         <div class="chips">
-          <span class="chip">RabbitMQ</span>
+          <span class="chip">RabbitMQ <span class="lv">principal</span></span>
           <span class="chip">MQTT</span>
           <span class="chip">WebSocket</span>
           <span class="chip">Webhook</span>
@@ -782,28 +781,20 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
       <div class="stack-card reveal" data-cat="db">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>bancos de dados &amp; cache</h3>
         <div class="chips">
-          <span class="chip">PostgreSQL</span>
-          <span class="chip">MySQL</span>
-          <span class="chip">Oracle</span>
-          <span class="chip">IBM DB2</span>
-          <span class="chip">SQL Server</span>
-          <span class="chip">MariaDB</span>
-          <span class="chip">MongoDB <span class="lv">NoSQL</span></span>
-          <span class="chip">Redis <span class="lv">cache · sessão · tokens</span></span>
+          <span class="chip">PostgreSQL <span class="lv">principal</span></span>
+          <span class="chip">MySQL <span class="lv">uso frequente</span></span>
+          <span class="chip">MongoDB <span class="lv">uso frequente · NoSQL</span></span>
+          <span class="chip">Redis <span class="lv">principal · cache · sessão</span></span>
           <span class="chip">ElasticSearch <span class="lv">busca</span></span>
           <span class="chip">ClickHouse <span class="lv">logs · métricas</span></span>
-          <span class="chip">SQLite</span>
         </div>
       </div>
       <div class="stack-card reveal" data-cat="deploy">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v8"/><path d="m8 17 4-4 4 4"/><path d="M20.9 18.1A5 5 0 0 0 18 9h-1.3A8 8 0 1 0 3 16.3"/></svg>deploy, hosting &amp; domínios</h3>
         <div class="chips">
           <span class="chip">Vercel <span class="lv">deploy · edge</span></span>
-          <span class="chip">Netlify <span class="lv">deploy · build</span></span>
           <span class="chip">Cloudflare <span class="lv">DNS · CDN · SSL</span></span>
           <span class="chip">Supabase <span class="lv">Postgres · Auth</span></span>
-          <span class="chip">Blob Storage <span class="lv">Vercel · Azure</span></span>
-          <span class="chip">HostGator <span class="lv">hospedagem</span></span>
           <span class="chip">GitHub Pages</span>
           <span class="chip">Domínios / DNS</span>
           <span class="chip">Deploy contínuo</span>
@@ -812,15 +803,12 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
       <div class="stack-card reveal" data-cat="infra">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.6 1.5A4 4 0 0 0 6.5 19z"/></svg>cloud, infra &amp; devops</h3>
         <div class="chips">
-          <span class="chip">Docker</span>
+          <span class="chip">Docker <span class="lv">principal</span></span>
           <span class="chip">Kubernetes</span>
           <span class="chip">Docker Compose</span>
           <span class="chip">Portainer</span>
           <span class="chip">CI/CD</span>
-          <span class="chip">AWS <span class="lv">Lambda · Gateway · Queue</span></span>
-          <span class="chip">Azure <span class="lv">Blob · Queue</span></span>
-          <span class="chip">Oracle Cloud</span>
-          <span class="chip">Google Cloud</span>
+          <span class="chip">AWS <span class="lv">conhecimento</span></span>
         </div>
       </div>
       <div class="stack-card reveal" data-cat="deliv">
@@ -860,7 +848,6 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15v2"/><path d="M12 10v7"/><path d="M17 6v11"/></svg>dados, BI &amp; IA</h3>
         <div class="chips">
           <span class="chip">Power BI</span>
-          <span class="chip">Google Data Studio</span>
           <span class="chip">Reconhecimento facial</span>
           <span class="chip">OCR</span>
           <span class="chip">Web scraping</span>
@@ -875,24 +862,24 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">projetos</div>
-      <h2>Arquiteturas fictícias que projetei para demonstrar capacidade.</h2>
-      <p data-i18n>Todos os projetos abaixo são <b>fictícios e ilustrativos</b>, criados como estudo de arquitetura. Nenhum representa cliente, empregador, produto interno ou sistema real.</p>
+      <h2>Arquiteturas que projetei para demonstrar capacidade.</h2>
+      <p data-i18n>As arquiteturas abaixo são <b>baseadas em experiência real de produção, anonimizadas por confidencialidade</b>: nomes de clientes, órgãos, produtos e métricas internas foram removidos ou generalizados. O que está aqui é o desenho da solução e as decisões técnicas — sem expor nenhum sistema real.</p>
     </div>
 
     <!-- FLAGSHIP: interactive pipeline -->
     <div class="flagship reveal">
       <div class="flag-top">
         <div>
-          <div class="tag">// arquitetura ilustrativa · event-driven</div>
-          <h3>Pipeline de visão computacional — arquitetura fictícia</h3>
-          <p data-i18n>Exemplo fictício de arquitetura orientada a eventos que recebe imagens de múltiplas fontes, distribui por filas e entrega a um serviço de IA. Ilustra um desafio de <b>engenharia de fluxo</b>: processar imagens em alto volume com confiabilidade. Clique em cada estágio para ver o que acontece.</p>
+          <div class="tag">// experiência real · anonimizado · event-driven</div>
+          <h3>Pipeline de visão computacional</h3>
+          <p data-i18n>Arquitetura orientada a eventos que recebe imagens de múltiplas fontes, distribui por filas e entrega a um serviço de IA. Ilustra um desafio de <b>engenharia de fluxo</b>: processar imagens em alto volume com confiabilidade. Clique em cada estágio para ver o que acontece.</p>
         </div>
         <div class="flag-badges">
           <span>Go</span><span>Python</span><span>RabbitMQ</span><span>ClickHouse</span><span>Grafana</span>
         </div>
       </div>
 
-      <div class="pipe" id="pipe" role="tablist" aria-label="Estágios do pipeline fictício de visão computacional" data-i18n-attr="aria-label" data-i18n-skip></div>
+      <div class="pipe" id="pipe" role="tablist" aria-label="Estágios do pipeline de visão computacional" data-i18n-attr="aria-label" data-i18n-skip></div>
 
       <div class="pdetail" id="pdetail" role="tabpanel" aria-live="polite" data-i18n-skip>
         <div class="pd-h" id="pdH">estágio 01</div>
@@ -915,7 +902,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
 
     <!-- grid -->
     <div class="proj-grid" id="projGrid" data-i18n-skip></div>
-    <p class="proj-note reveal">// projetos fictícios de estudo — arquitetura e decisões técnicas descritas para fins de portfólio.</p>
+    <p class="proj-note reveal">// arquitetura e decisões técnicas descritas para fins de portfólio. Código aberto: <a href="https://github.com/LucasCosta-devpy/mercado-autonomo" target="_blank" rel="noopener">mercado-autonomo ↗</a></p>
   </div>
 </section>
 
@@ -924,8 +911,8 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">atuação</div>
-      <h2>Frentes de estudo e capacidade técnica.</h2>
-      <p>Temas fictícios que uso para exercitar arquitetura, integração e sustentação.</p>
+      <h2>Frentes de atuação e capacidade técnica.</h2>
+      <p>Frentes em que atuo — os exemplos desta seção são baseados em experiência real e anonimizados por confidencialidade, sem cliente ou empregador representado.</p>
     </div>
     <div class="ledger reveal" id="areas" data-i18n-skip></div>
   </div>
@@ -1036,7 +1023,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">trajetória</div>
-      <h2>Do estágio à liderança técnica de produto.</h2>
+      <h2>Do estágio à responsabilidade técnica por entregas críticas.</h2>
     </div>
     <div class="tl" id="timeline" data-i18n-skip></div>
   </div>
@@ -1061,6 +1048,10 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
         <a href="https://www.linkedin.com/in/lucas-costa-24078" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4M11 13v4"/></svg>
           LinkedIn
+        </a>
+        <a href="https://github.com/LucasCosta-devpy" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.2-.4 6.6-1.6 6.6-7.1a5.5 5.5 0 0 0-1.5-3.8 5.1 5.1 0 0 0-.1-3.8s-1.2-.4-4 1.5a13.7 13.7 0 0 0-7.4 0c-2.8-1.9-4-1.5-4-1.5a5.1 5.1 0 0 0-.1 3.8A5.5 5.5 0 0 0 3.4 8.4c0 5.5 3.4 6.8 6.6 7.1a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+          GitHub
         </a>
         <a href="curriculo.html">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3v5h5M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M12 12v6m0 0-2.5-2.5M12 18l2.5-2.5"/></svg>
@@ -1105,7 +1096,7 @@ const IC = {
 /* ============================================================
    HERO — role rotator + flow strip
    ============================================================ */
-const roles = ['Desenvolvedor de Software','back end e integrações','Go · Python · sistemas orientados a eventos','atuação de tech lead em entregas críticas','CI/CD · testes automatizados · releases'];
+const roles = ['Desenvolvedor de Software','back end e integrações','Go · Python · sistemas orientados a eventos','responsável técnico por entregas críticas','CI/CD · testes automatizados · releases'];
 const roleText = document.getElementById('roleText');
 let rI=0, cI=0, del=false;
 function typeRole(){
@@ -1138,7 +1129,7 @@ flowNodes.forEach((n,i)=>{
 });
 
 /* ============================================================
-   PIPELINE interativo (fictício)
+   PIPELINE interativo (anonimizado)
    ============================================================ */
 const stages = [
   {ic:'upload',t:'Upload Gateway',h:'entrada · SFTP / API',d:'Recebe imagens de sistemas externos e câmeras. Faz a validação inicial: formato, tamanho e integridade antes de qualquer processamento.',l:['Validação de formato e integridade','Recepção via SFTP ou API','Barreira contra payloads inválidos']},
@@ -1179,49 +1170,55 @@ I18N.onChange(()=>{ buildPipe(); selStage(curStage); });
    PROJETOS
    ============================================================ */
 const projects = [
-  {kind:'cap', f:['data','integration'], tag:'arquitetura fictícia · plataforma de dados', badge:'estudo',
-   t:'DataGate fictício — dados self-service',
+  {kind:'prod', f:['alerts','data','integration'], tag:'código aberto · monitoramento em tempo real', badge:'GitHub',
+   t:'Mercado autônomo — monitoramento de compras',
+   sub:'API Go · eventos → regras de alerta → notificações',
+   d:'Projeto público de estudo: recebe eventos de compra, acesso e câmera, aplica regras de alerta (valor alto, fora de horário, duplicidade) e dispara notificações, com métricas e diagrama de arquitetura no repositório.',
+   link:'https://github.com/LucasCosta-devpy/mercado-autonomo', linkLabel:'ver código no GitHub ↗',
+   tech:['Go','REST','Webhooks','Docker']},
+  {kind:'cap', f:['data','integration'], tag:'arquitetura · plataforma de dados', badge:'anonimizado',
+   t:'DataGate — dados self-service',
    sub:'API Go multi-tenant · SQL → endpoint REST',
-   d:'Projeto fictício de plataforma que transforma consulta SQL em endpoint REST autenticado, com conexão cadastrada pelo usuário, endpoint versionado e cache.',
+   d:'Plataforma que transforma consulta SQL em endpoint REST autenticado, com conexão cadastrada pelo usuário, endpoint versionado e cache.',
    bul:['Autenticação segregada por domínio de confiança e segredos distintos.','Credenciais cifradas em repouso com <b>AES-256-GCM</b> e rotação de chaves.','Cache em Redis, jobs agendados, exportação e webhooks.'],
    tech:['Go','PostgreSQL','MySQL','ClickHouse','MongoDB','Redis','JWT','Docker']},
-  {kind:'cap', f:['ia','integration'], tag:'arquitetura fictícia · visão computacional', badge:'estudo',
+  {kind:'cap', f:['ia','integration'], tag:'arquitetura · visão computacional', badge:'anonimizado',
    t:'Ingestão de imagens em tempo real',
    sub:'Consumidor Go · fila → object storage → API de IA',
-   d:'Projeto fictício de ponte entre fila de capturas, object storage e serviço de visão computacional, com réplicas processando imagens em paralelo.',
+   d:'Ponte entre fila de capturas, object storage e serviço de visão computacional, com réplicas processando imagens em paralelo.',
    bul:['Retry com TTL, reprocessamento e dead-letter.','Validação e estabilização do arquivo antes do envio.','Circuit breaker e cache de sessão compartilhado.'],
    tech:['Go','RabbitMQ','Object Storage','Redis','MQTT','Docker']},
-  {kind:'cap', f:['alerts','data'], tag:'arquitetura fictícia · alertas', badge:'estudo',
+  {kind:'cap', f:['alerts','data'], tag:'arquitetura · alertas', badge:'anonimizado',
    t:'Relatórios de alerta por e-mail',
    sub:'Serviço Go · banco relacional → SMTP',
-   d:'Projeto fictício que consolida alertas e entrega relatórios em texto e HTML aos destinatários corretos, sem duplicidades.',
+   d:'Serviço que consolida alertas e entrega relatórios em texto e HTML aos destinatários corretos, sem duplicidades.',
    bul:['Envio em lote por conexão SMTP reutilizada.','Validação de e-mail com consulta MX em cache.','Deduplicação por destinatário.'],
    tech:['Go','MySQL','SMTP','Templates HTML','REST','Docker']},
-  {kind:'cap', f:['infra','integration'], tag:'arquitetura fictícia · automação', badge:'estudo',
+  {kind:'cap', f:['infra','integration'], tag:'arquitetura · automação', badge:'anonimizado',
    t:'Agendador de containers',
    sub:'API REST Go · execução única garantida',
-   d:'Projeto fictício de serviço que agenda imagens Docker por intervalo ou cron, garantindo uma única instância por imagem.',
+   d:'Serviço que agenda imagens Docker por intervalo ou cron, garantindo uma única instância por imagem.',
    bul:['Controle de instância única por imagem.','CRUD de tarefas e recarga no boot.','Health check e graceful shutdown.'],
    tech:['Go','Docker Engine API','cron','REST','Docker Compose']},
-  {kind:'cap', f:['alerts','integration'], tag:'arquitetura fictícia · alertas', badge:'multicanal',
+  {kind:'cap', f:['alerts','integration'], tag:'arquitetura · alertas', badge:'multicanal',
    t:'Central de alertas multicanal',
-   d:'Plataforma fictícia onde canais de mensageria e e-mail geram um endpoint reutilizável para disparar alertas com segurança.',
+   d:'Plataforma onde canais de mensageria e e-mail geram um endpoint reutilizável para disparar alertas com segurança.',
    tech:['Go','Mensageria','SMTP','Webhook']},
-  {kind:'cap', f:['observ','alerts'], tag:'arquitetura fictícia · observabilidade', badge:'auditoria',
+  {kind:'cap', f:['observ','alerts'], tag:'arquitetura · observabilidade', badge:'auditoria',
    t:'Observabilidade fim a fim',
-   d:'Camada fictícia de logs e alertas: logs JSON centralizados, métricas, retenção temporária e trilha de auditoria.',
+   d:'Camada de logs e alertas: logs JSON centralizados, métricas, retenção temporária e trilha de auditoria.',
    tech:['Grafana','Prometheus','Promtail','ClickHouse','WebSocket']},
-  {kind:'cap', f:['integration'], tag:'arquitetura fictícia · integrações', badge:'estudo',
+  {kind:'cap', f:['integration'], tag:'arquitetura · integrações', badge:'anonimizado',
    t:'Integrações sob demanda',
-   d:'Estudos fictícios de integração: APIs externas, web scraping, mensageria e sincronização de bancos com relatórios web seguros.',
+   d:'APIs externas, web scraping, mensageria e sincronização de bancos com relatórios web seguros.',
    tech:['Go','Python','Web scraping','MQTT','REST']},
-  {kind:'cap', f:['ia','infra'], tag:'arquitetura fictícia · hardware + software', badge:'edge',
+  {kind:'cap', f:['ia','infra'], tag:'arquitetura · hardware + software', badge:'edge',
    t:'Micro apps locais e hardware',
-   d:'Aplicativos fictícios que rodam localmente e conectam hardware a software de controle e análise.',
+   d:'Aplicativos que rodam localmente e conectam hardware a software de controle e análise.',
    tech:['Go','Python','MQTT','SQLite']}
 ];
 const grid = document.getElementById('projGrid');
-const kindLabel = {prod:'produção', cap:'fictício'};
+const kindLabel = {prod:'produção', cap:'anonimizado'};
 let curFilter = 'all';
 const openCards = new Set();   // índices dos cards expandidos (sobrevive à troca de filtro e de idioma)
 function renderProjects(filter=curFilter){
@@ -1238,6 +1235,7 @@ function renderProjects(filter=curFilter){
       <p>${T(p.d)}</p>
       ${p.bul ? `<button class="more" type="button" aria-expanded="${isOpen}">${T(isOpen?'ocultar detalhes':'detalhes técnicos')} <i>▾</i></button>
       <div class="bul"><div><ul>${p.bul.map(b=>`<li>${T(b)}</li>`).join('')}</ul></div></div>` : ''}
+      ${p.link ? `<p class="proj-link"><a href="${p.link}" target="_blank" rel="noopener">${T(p.linkLabel)}</a></p>` : ''}
       <div class="tech">${p.tech.map(t=>`<span>${T(t)}</span>`).join('')}</div>`;
     grid.appendChild(c);
   });
@@ -1261,15 +1259,15 @@ document.getElementById('filters').addEventListener('click',e=>{
    ATUAÇÃO — frentes de trabalho
    ============================================================ */
 const areas = [
-  {t:'Plataformas de dados', d:'Estudos fictícios de APIs de dados, dashboards e materialização de consultas.',
+  {t:'Plataformas de dados', d:'APIs de dados, dashboards e materialização de consultas.',
    items:['APIs REST','Cache','Dashboards']},
-  {t:'Integrações orientadas a eventos', d:'Estudos fictícios de mensageria, filas, retry e dead-letter.',
+  {t:'Integrações orientadas a eventos', d:'Mensageria, filas, retry e dead-letter.',
    items:['RabbitMQ','MQTT','Webhooks']},
-  {t:'Alertas e notificações', d:'Estudos fictícios de orquestração de alertas multicanal com deduplicação.',
+  {t:'Alertas e notificações', d:'Orquestração de alertas multicanal com deduplicação.',
    items:['E-mail','Mensageria','Auditoria']},
-  {t:'Observabilidade', d:'Logs estruturados, métricas e alertas proativos em cenários fictícios.',
+  {t:'Observabilidade', d:'Logs estruturados, métricas e alertas proativos.',
    items:['Grafana','Prometheus','Logs JSON']},
-  {t:'Provas de conceito', d:'Protótipos fictícios para validar ideias de arquitetura antes de investir.',
+  {t:'Provas de conceito', d:'Protótipos para validar ideias de arquitetura antes de investir.',
    items:['Tempo real com SSE','APIs','Workers']},
   {t:'Sustentação e evolução', live:'contínuo', d:'Correção, investigação e manutenção com foco em confiabilidade.',
    items:['Correção de erros','Investigação técnica','Melhorias de confiabilidade']}
@@ -1335,13 +1333,15 @@ I18N.onChange(renderPractices);
    ============================================================ */
 const tl=[
   {now:true,when:'nov 2026 — atual',org:'DGT Tecnologia · RS',t:'Desenvolvedor Back End Pleno 2',
-   d:'Desenvolvimento de software com foco em back end e integrações em Go e Python, sistemas orientados a eventos, mensageria e automação. Atuação de tech lead em entregas críticas, apoio técnico ao time e reuniões técnicas para traduzir requisitos em solução.'},
+   d:'Desenvolvimento de software com foco em back end e integrações em Go e Python, sistemas orientados a eventos, mensageria e automação. Responsável técnico por entregas críticas, apoio técnico ao time e reuniões técnicas para traduzir requisitos em solução.'},
   {when:'mar 2024 — out 2026',org:'DGT Tecnologia · RS',t:'Desenvolvedor Back End Pleno',
    d:'Desenvolvimento back-end, integrações, DevOps com Docker e Kubernetes, Git flow, pipelines CI/CD e testes automatizados.'},
   {when:'mai 2023 — mar 2024',org:'DGT Tecnologia',t:'Analista de Desenvolvimento de Sistema Pleno',
    d:'Integrações de API, automação de dados e tarefas, containerização, filas de mensagens e arquitetura de banco de dados.'},
   {when:'out 2022 — mai 2023',org:'DGT Tecnologia',t:'Analista de Sistema Júnior',
    d:'Desenvolvimento, documentação técnica, automação de processos e integração de sistemas.'},
+  {when:'mar 2021 — abr 2022',org:'TK Elevator',t:'Estágio — Data Science e Programação CNC',
+   d:'Automação de tarefas e análise de dados (Python, Power BI), gestão de bancos de dados e apoio a processos e desenhos técnicos.'},
   {when:'2018 — 2021',org:'Consultoria e projetos próprios',t:'Consultor de Software / Desenvolvedor Back End',
    d:'Construção de back end de sistemas, pequenas arquiteturas integradas a bancos de dados e fluxos de eventos, módulos de compras e cadastros.'}
 ];
