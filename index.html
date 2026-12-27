@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Lucas Costa — Desenvolvedor Back-End</title>
-<meta name="description" data-i18n-attr="content" content="Portfólio de Lucas dos Santos Costa — desenvolvedor back-end especializado em sistemas orientados a eventos, integrações de alta escala, mensageria, observabilidade e reconhecimento facial em tempo real (Go + Python). Entrega com Git flow, pipelines CI/CD, testes automatizados e homologação." />
+<title>Lucas Costa — Desenvolvedor de Software</title>
+<meta name="description" data-i18n-attr="content" content="Portfólio de Lucas dos Santos Costa — desenvolvedor de software especializado em back end, integrações, sistemas orientados a eventos, mensageria e observabilidade (Go + Python). Projetos exibidos são fictícios e ilustrativos." />
 <style>
 /* ============================================================
    TOKENS — telemetry console
@@ -548,17 +548,6 @@ section{padding:64px 0;position:relative}
 .pcard li::before{content:"▸";position:absolute;left:0;top:0;color:var(--accent);font-size:.82rem}
 .pcard li b{color:var(--ink-strong);font-weight:650}
 
-/* clients */
-.clients{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
-.client{
-  display:flex;align-items:center;gap:11px;border:1px solid var(--line);background:var(--panel);
-  border-radius:11px;padding:14px 18px;box-shadow:var(--shadow);transition:border-color .18s, transform .18s;
-}
-.client:hover{border-color:var(--accent);transform:translateY(-2px)}
-.client .glyph{width:34px;height:34px;border-radius:8px;background:var(--panel-2);border:1px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-weight:700;color:var(--accent);font-size:13px}
-.client .ct b{display:block;color:var(--ink-strong);font-size:.95rem;font-weight:650;line-height:1.2}
-.client .ct small{font-family:var(--mono);color:var(--muted);font-size:11px}
-.clients-note{font-family:var(--mono);color:var(--muted-2);font-size:12.5px;margin-top:16px}
 
 /* timeline */
 .tl{border-left:2px solid var(--line);margin-left:8px;padding-left:26px;display:flex;flex-direction:column;gap:26px}
@@ -627,7 +616,6 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
       <a href="#projetos">projetos</a>
       <a href="#atuacao">atuação</a>
       <a href="#metodo">método</a>
-      <a href="#clientes">clientes</a>
       <a href="#trajetoria">trajetória</a>
       <a href="#contato">contato</a>
     </div>
@@ -639,14 +627,13 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-copy">
-        <div class="status"><span class="pulse"></span> disponível para novos projetos · Estância Velha / Porto Alegre — RS</div>
+        <div class="status"><span class="pulse"></span> Desenvolvedor de Software · back end e integrações · RS — Brasil</div>
         <h1>Lucas dos<br>Santos <span class="grad">Costa</span></h1>
         <div class="role-line" id="roleLine"><span id="roleText" data-i18n-skip></span><span class="caret">▋</span></div>
         <p class="lede" data-i18n>
-          Construo <b>sistemas orientados a eventos</b> que processam dados em tempo real e conversam
-          com o mundo por meio de <b>integrações</b>. Já entreguei <b>+50 integrações</b> — do micro ao
-          macro — em <b>Go</b> e <b>Python</b>, com mensageria, observabilidade fim a fim e pipelines de
-          reconhecimento facial que processam milhares de faces em segundos.
+          Estudo e construo <b>sistemas orientados a eventos</b> e <b>integrações</b> em <b>Go</b> e
+          <b>Python</b>, com mensageria, observabilidade fim a fim e arquiteturas de processamento em
+          tempo real. Os projetos exibidos aqui são <b>fictícios e ilustrativos</b>, criados para demonstrar capacidade técnica.
         </p>
         <div class="cta-row">
           <a href="#projetos" class="btn btn-primary">Ver projetos ↓</a>
@@ -665,10 +652,10 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
               <div class="screen">
                 <div class="win-bar"><span></span><span></span><span></span><em>main.go</em></div>
                 <div class="code">
-                  <div class="ln"><span class="cm">// vision pipeline</span></div>
+                  <div class="ln"><span class="cm">// event pipeline</span></div>
                   <div class="ln"><span class="kw">func</span> <span class="fn">main</span>() {</div>
-                  <div class="ln ind">app := vision.<span class="fn">New</span>()</div>
-                  <div class="ln ind">q := queue.<span class="fn">Connect</span>(<span class="str">"faces"</span>)</div>
+                  <div class="ln ind">app := events.<span class="fn">New</span>()</div>
+                  <div class="ln ind">q := queue.<span class="fn">Open</span>(<span class="str">"eventos"</span>)</div>
                   <div class="ln ind"><span class="kw">for</span> msg := <span class="kw">range</span> q.<span class="fn">Stream</span>() {</div>
                   <div class="ln ind2"><span class="kw">go</span> app.<span class="fn">Recognize</span>(msg)</div>
                   <div class="ln ind">}</div>
@@ -690,17 +677,17 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
     <div class="flowstrip reveal" aria-hidden="true">
       <div class="fs-head">
         <span>event-driven pipeline · live</span>
-        <span class="fs-tps">▲ throughput: milhares de eventos/s</span>
+        <span class="fs-tps">▲ arquitetura orientada a eventos</span>
       </div>
       <div class="flow" id="flowStrip"></div>
     </div>
 
     <!-- stats -->
     <div class="stats reveal" style="margin-top:22px">
-      <div class="stat"><div class="num" data-count="200" data-suffix="+">0</div><div class="lab">entregas realizadas</div></div>
-      <div class="stat"><div class="num" data-count="8" data-suffix="+">0</div><div class="lab">anos em produção</div></div>
-      <div class="stat"><div class="num">Go<span class="plus">+</span>Py</div><div class="lab">stack principal em produção</div></div>
-      <div class="stat"><div class="num" data-count="8" data-suffix="+">0</div><div class="lab">clientes públicos e privados</div></div>
+      <div class="stat"><div class="num" data-count="8" data-suffix="+">0</div><div class="lab">anos de experiência</div></div>
+      <div class="stat"><div class="num">3</div><div class="lab">idiomas neste portfólio</div></div>
+      <div class="stat"><div class="num">Go<span class="plus">+</span>Py</div><div class="lab">stack principal</div></div>
+      <div class="stat"><div class="num">100<span class="plus">%</span></div><div class="lab">projetos fictícios ilustrativos</div></div>
     </div>
   </div>
 </header>
@@ -715,31 +702,29 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
     <div class="about-grid">
       <div class="about-body reveal">
         <p data-i18n>
-          Desenvolvo <b>sistemas orientados a eventos</b>, <b>integrações</b> e <b>automações</b> para
-          clientes públicos e privados, de aplicações locais a plataformas completas de dados, alertas
-          e reconhecimento facial. Acompanho o ciclo inteiro: desenho, implementação, publicação e
-          <b>sustentação em produção</b>.
+          Desenvolvo <b>sistemas orientados a eventos</b>, <b>integrações</b> e <b>automações</b>, de
+          aplicações locais a plataformas completas de dados e alertas. Acompanho o ciclo inteiro:
+          desenho, implementação, publicação e <b>sustentação</b>.
         </p>
         <p data-i18n>
           Uso <b>Go</b> onde desempenho e concorrência importam e <b>Python</b> na análise de dados e
           em provas de conceito. <b>Segurança</b> e <b>auditoria</b> entram no desenho, não depois.
-          Apoio tecnicamente os demais desenvolvedores e participo das reuniões técnicas com
-          clientes, traduzindo requisitos em solução.
+          Apoio tecnicamente os demais desenvolvedores e participo de reuniões técnicas,
+          traduzindo requisitos em solução.
         </p>
         <p data-i18n>
           Entrego com <b>ambientes separados</b>, <b>pipelines e testes automatizados</b> e comunicação
-          transparente com a equipe e o cliente. <a href="#metodo">Veja o método →</a>
+          transparente com a equipe e stakeholders. <a href="#metodo">Veja o método →</a>
         </p>
       </div>
       <div class="about-card reveal">
-        <div class="row"><span class="k">função</span><span class="v">Back-End Pleno</span></div>
-        <div class="row"><span class="k">também</span><span class="v">DevOps · Docker · Front-end</span></div>
+        <div class="row"><span class="k">função</span><span class="v">Desenvolvedor de Software · Back End Pleno 2</span></div>
+        <div class="row"><span class="k">atuação</span><span class="v">Tech lead em entregas críticas · DevOps · Docker</span></div>
         <div class="row"><span class="k">linguagens</span><span class="v">Go · Python · TS</span></div>
         <div class="row"><span class="k">dados</span><span class="v">PostgreSQL · MongoDB · Redis</span></div>
         <div class="row"><span class="k">mensageria</span><span class="v">RabbitMQ · MQTT</span></div>
         <div class="row"><span class="k">entrega</span><span class="v">Git flow · CI/CD · testes</span></div>
         <div class="row"><span class="k">local</span><span class="v">RS — Brasil</span></div>
-        <div class="row"><span class="k">status</span><span class="v"><span class="on">● aberto a propostas</span></span></div>
       </div>
     </div>
   </div>
@@ -750,8 +735,8 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">stack</div>
-      <h2>Ferramentas que uso em produção.</h2>
-      <p>Selecionadas pela necessidade real dos projetos — não por moda. Use as abas para ir direto ao grupo que interessa.</p>
+      <h2>Ferramentas do meu repertório técnico.</h2>
+      <p>Selecionadas pela necessidade de cada arquitetura — não por moda. Use as abas para ir direto ao grupo que interessa.</p>
     </div>
 
     <div class="filters reveal" id="stackTabs">
@@ -771,7 +756,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
       <div class="stack-card reveal" data-cat="lang">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg>linguagens</h3>
         <div class="chips">
-          <span class="chip">Go <span class="lv">produção</span></span>
+          <span class="chip">Go <span class="lv">principal</span></span>
           <span class="chip">Python <span class="lv">avançado</span></span>
           <span class="chip">TypeScript</span>
           <span class="chip">JavaScript</span>
@@ -864,11 +849,11 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
       <div class="stack-card reveal" data-cat="api">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v4"/></svg>APIs de terceiros</h3>
         <div class="chips">
-          <span class="chip">Zabbix API</span>
-          <span class="chip">Digifort API</span>
-          <span class="chip">IPX API</span>
-          <span class="chip">FindFace Multi API</span>
-          <span class="chip">API de placas</span>
+          <span class="chip">APIs REST</span>
+          <span class="chip">Webhooks</span>
+          <span class="chip">APIs de mensageria</span>
+          <span class="chip">APIs de visão computacional</span>
+          <span class="chip">APIs de monitoramento</span>
         </div>
       </div>
       <div class="stack-card reveal" data-cat="bi">
@@ -876,8 +861,6 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
         <div class="chips">
           <span class="chip">Power BI</span>
           <span class="chip">Google Data Studio</span>
-          <span class="chip">Klipfolio</span>
-          <span class="chip">FindFace</span>
           <span class="chip">Reconhecimento facial</span>
           <span class="chip">OCR</span>
           <span class="chip">Web scraping</span>
@@ -892,8 +875,8 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">projetos</div>
-      <h2>Sistemas que projetei, escrevi e coloquei em produção.</h2>
-      <p data-i18n>Seleção de projetos autorais em operação hoje, descritos pela arquitetura e pelo problema que resolveram. Detalhes sensíveis — domínios, credenciais e regras internas de cliente — foram omitidos. Os cartões marcados como <b>capacidade</b> são arquiteturas ilustrativas.</p>
+      <h2>Arquiteturas fictícias que projetei para demonstrar capacidade.</h2>
+      <p data-i18n>Todos os projetos abaixo são <b>fictícios e ilustrativos</b>, criados como estudo de arquitetura. Nenhum representa cliente, empregador, produto interno ou sistema real.</p>
     </div>
 
     <!-- FLAGSHIP: interactive pipeline -->
@@ -901,15 +884,15 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
       <div class="flag-top">
         <div>
           <div class="tag">// arquitetura ilustrativa · event-driven</div>
-          <h3>VisionFlow — reconhecimento facial em tempo real</h3>
-          <p data-i18n>Exemplo de arquitetura orientada a eventos que recebe imagens de múltiplas fontes, distribui por filas e entrega a um serviço de IA. Ilustra um desafio real de <b>engenharia de fluxo</b>: viabilizar o processamento de milhares de faces em segundos. Clique em cada estágio para ver o que acontece.</p>
+          <h3>Pipeline de visão computacional — arquitetura fictícia</h3>
+          <p data-i18n>Exemplo fictício de arquitetura orientada a eventos que recebe imagens de múltiplas fontes, distribui por filas e entrega a um serviço de IA. Ilustra um desafio de <b>engenharia de fluxo</b>: processar imagens em alto volume com confiabilidade. Clique em cada estágio para ver o que acontece.</p>
         </div>
         <div class="flag-badges">
           <span>Go</span><span>Python</span><span>RabbitMQ</span><span>ClickHouse</span><span>Grafana</span>
         </div>
       </div>
 
-      <div class="pipe" id="pipe" role="tablist" aria-label="Estágios do pipeline VisionFlow" data-i18n-attr="aria-label" data-i18n-skip></div>
+      <div class="pipe" id="pipe" role="tablist" aria-label="Estágios do pipeline fictício de visão computacional" data-i18n-attr="aria-label" data-i18n-skip></div>
 
       <div class="pdetail" id="pdetail" role="tabpanel" aria-live="polite" data-i18n-skip>
         <div class="pd-h" id="pdH">estágio 01</div>
@@ -932,7 +915,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
 
     <!-- grid -->
     <div class="proj-grid" id="projGrid" data-i18n-skip></div>
-    <p class="proj-note reveal">// código-fonte sob NDA — posso detalhar arquitetura, decisões técnicas e trechos representativos em entrevista.</p>
+    <p class="proj-note reveal">// projetos fictícios de estudo — arquitetura e decisões técnicas descritas para fins de portfólio.</p>
   </div>
 </section>
 
@@ -941,8 +924,8 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">atuação</div>
-      <h2>Frentes de trabalho, do produto à sustentação.</h2>
-      <p>Produtos, projetos por cliente e rotinas internas em que atuo.</p>
+      <h2>Frentes de estudo e capacidade técnica.</h2>
+      <p>Temas fictícios que uso para exercitar arquitetura, integração e sustentação.</p>
     </div>
     <div class="ledger reveal" id="areas" data-i18n-skip></div>
   </div>
@@ -1048,19 +1031,6 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   </div>
 </section>
 
-<!-- CLIENTES -->
-<section id="clientes">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">clientes</div>
-      <h2>Entregas para o setor público e privado.</h2>
-      <p>Sistemas de missão crítica, com requisitos reais de segurança, escala e disponibilidade.</p>
-    </div>
-    <div class="clients reveal" id="clients" data-i18n-skip></div>
-    <p class="clients-note reveal">// entre outros diversos clientes públicos e privados.</p>
-  </div>
-</section>
-
 <!-- TRAJETÓRIA -->
 <section id="trajetoria">
   <div class="wrap">
@@ -1077,8 +1047,8 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="contact reveal">
       <div class="eyebrow" style="justify-content:center;display:flex">contato</div>
-      <h2>Vamos construir algo que escala.</h2>
-      <p>Precisa integrar sistemas, processar dados em tempo real ou tirar uma ideia do papel? Me chama.</p>
+      <h2>Contato profissional.</h2>
+      <p>Para conversar sobre arquitetura de software, integrações e sistemas orientados a eventos.</p>
       <div class="contact-links">
         <a href="mailto:lucas_dscosta@hotmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
@@ -1103,7 +1073,7 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
 
 <footer>
   <div class="wrap foot">
-    <span>© <span id="yr"></span> Lucas dos Santos Costa · Desenvolvedor Back-End</span>
+    <span>© <span id="yr"></span> Lucas dos Santos Costa · Desenvolvedor de Software</span>
     <span>construído em HTML + CSS · sem dependências · <a href="curriculo.html">currículo →</a></span>
   </div>
 </footer>
@@ -1135,7 +1105,7 @@ const IC = {
 /* ============================================================
    HERO — role rotator + flow strip
    ============================================================ */
-const roles = ['Desenvolvedor Back-End','Go · Python · integrações','sistemas orientados a eventos','CI/CD · testes automatizados · releases','back-end é meu foco — full-stack quando precisa'];
+const roles = ['Desenvolvedor de Software','back end e integrações','Go · Python · sistemas orientados a eventos','atuação de tech lead em entregas críticas','CI/CD · testes automatizados · releases'];
 const roleText = document.getElementById('roleText');
 let rI=0, cI=0, del=false;
 function typeRole(){
@@ -1168,17 +1138,17 @@ flowNodes.forEach((n,i)=>{
 });
 
 /* ============================================================
-   PIPELINE interativo (VisionFlow)
+   PIPELINE interativo (fictício)
    ============================================================ */
 const stages = [
   {ic:'upload',t:'Upload Gateway',h:'entrada · SFTP / API',d:'Recebe imagens de sistemas externos e câmeras. Faz a validação inicial: formato, tamanho e integridade antes de qualquer processamento.',l:['Validação de formato e integridade','Recepção via SFTP ou API','Barreira contra payloads inválidos']},
   {ic:'storage',t:'Cloud Storage',h:'armazenamento seguro',d:'A imagem é persistida em storage de objetos com alta disponibilidade, versionamento e retenção configurável.',l:['Armazenamento durável e criptografado','Alta disponibilidade','Retenção e versionamento configuráveis']},
   {ic:'event',t:'Event Dispatcher',h:'distribuição de eventos',d:'Detecta o novo arquivo e gera um evento de criação, entregue de forma confiável e escalável ao processador.',l:['Detecção de novos arquivos','Geração de evento de criação','Entrega confiável e escalável']},
   {ic:'gear',t:'Metadata Processor',h:'processamento (Go)',d:'Consome o evento, extrai e enriquece os metadados (nome, data, origem, câmera) e publica a mensagem na fila.',l:['Extração e enriquecimento de metadados','Escrito em Go pela performance','Publica mensagem na fila']},
-  {ic:'queue',t:'Message Broker',h:'fila de mensagens',d:'Buffer que desacopla os serviços com entrega garantida — o coração da escala. Mensagens persistidas com retry nativo.',l:['Desacoplamento entre serviços','Entrega garantida + dead-letter','Absorve picos de milhares de eventos']},
+  {ic:'queue',t:'Message Broker',h:'fila de mensagens',d:'Buffer que desacopla os serviços com entrega garantida — o coração da escala. Mensagens persistidas com retry nativo.',l:['Desacoplamento entre serviços','Entrega garantida + dead-letter','Absorve picos de eventos']},
   {ic:'worker',t:'AI Worker',h:'consumidores (Go)',d:'Workers consomem a fila, baixam a imagem, validam e preparam os dados, enviam para a IA e tratam erros.',l:['Consumo concorrente da fila','Preparo e envio para o serviço de IA','Tratamento de erros e reprocesso']},
-  {ic:'ai',t:'Vision AI Service',h:'reconhecimento',d:'Análise da imagem: reconhecimento facial, de objetos e OCR. Retorna o resultado — que segue para sucesso ou retry.',l:['Reconhecimento facial / objetos / OCR','Milhares de faces em segundos','Resultado auditado nos logs']},
-  {ic:'ok',t:'Sucesso',h:'resultado · auditoria',d:'Resultado salvo e imagem anotada. Notificação em tempo real na tela do cliente (WebSocket) e no WhatsApp, com trilha completa de auditoria no Grafana.',l:['Alerta em tela (WebSocket) + WhatsApp','Logs JSON no Grafana + retenção ClickHouse','Falhas vão para fila de retry / dead-letter'],term:true}
+  {ic:'ai',t:'Vision AI Service',h:'reconhecimento',d:'Análise da imagem: reconhecimento facial, de objetos e OCR. Retorna o resultado — que segue para sucesso ou retry.',l:['Reconhecimento facial / objetos / OCR','Processamento em alto volume','Resultado auditado nos logs']},
+  {ic:'ok',t:'Sucesso',h:'resultado · auditoria',d:'Resultado salvo e imagem anotada. Notificação em tempo real na tela do usuário (WebSocket) e por mensageria, com trilha completa de auditoria no Grafana.',l:['Alerta em tela (WebSocket) + mensageria','Logs JSON no Grafana + retenção ClickHouse','Falhas vão para fila de retry / dead-letter'],term:true}
 ];
 const pipe = document.getElementById('pipe');
 const pdH=document.getElementById('pdH'), pdT=document.getElementById('pdT'), pdP=document.getElementById('pdP'), pdL=document.getElementById('pdL');
@@ -1209,118 +1179,49 @@ I18N.onChange(()=>{ buildPipe(); selStage(curStage); });
    PROJETOS
    ============================================================ */
 const projects = [
-  /* ---------- sistemas em produção ---------- */
-  {kind:'prod', f:['data','integration'], tag:'plataforma de dados', badge:'multi-tenant',
-   t:'DataGate — plataforma de dados self-service',
+  {kind:'cap', f:['data','integration'], tag:'arquitetura fictícia · plataforma de dados', badge:'estudo',
+   t:'DataGate fictício — dados self-service',
    sub:'API Go multi-tenant · SQL → endpoint REST',
-   d:'Plataforma que transforma consulta SQL em endpoint REST autenticado. O cliente cadastra a própria conexão (PostgreSQL, MySQL, ClickHouse ou MongoDB), escreve a query e recebe um endpoint versionado, cacheado e pronto para consumo — sem precisar de um back-end dedicado para cada relatório.',
-   bul:[
-     'Autenticação <b>segregada por domínio de confiança</b>: JWT de aplicação, bearer de IdP e token de recurso com segredos distintos, validados na subida — segredo compartilhado derruba o deploy em vez de virar risco silencioso.',
-     'Credenciais de conexão cifradas em repouso com <b>AES-256-GCM</b>, em envelope versionado com rotação de chaves e comando dedicado de re-encriptação.',
-     'Camada de execução com <b>cache em Redis</b>, jobs agendados via cron para materializar consultas pesadas, exportação para Excel e webhooks de entrega.',
-     'Borda endurecida: <b>CORS fail-closed</b>, rate limit por IP com proxies confiáveis declarados, auditoria de acesso e telemetria própria.',
-     'Painel administrativo embarcado, pipeline de CI e deploy versionado em Docker Compose.'
-   ],
-   tech:['Go 1.23','Gin','PostgreSQL','MySQL','ClickHouse','MongoDB','Redis','RabbitMQ','JWT','AES-256-GCM','Docker']},
-
-  {kind:'prod', f:['ia','integration'], tag:'IA / visão computacional', badge:'escala horizontal',
-   t:'FaceBridge — ingestão de imagens em tempo real',
-   sub:'Consumidor Go · fila → object storage → API facial',
-   d:'Ponte entre a fila de capturas, o object storage e a API de reconhecimento facial. Lê o caminho da imagem publicado na fila, baixa a captura do bucket, valida o arquivo, entrega ao facial e só remove o objeto quando o processamento conclui com sucesso. Roda em N réplicas processando milhares de imagens em paralelo.',
-   bul:[
-     'Topologia de filas com <b>retry por TTL, reprocessamento manual e dead-letter</b>: erro definitivo sai da fila, erro temporário volta sozinho. Um arquivo ruim nunca trava o consumo.',
-     '<b>Estabilização de imagem</b> antes do envio — confere que o tamanho do objeto parou de variar, eliminando os falsos “arquivo corrompido” causados por upload ainda em andamento.',
-     '<b>Sessão facial única compartilhada</b> entre todas as réplicas: sem isso, cada container fazia o próprio login e estourava o limite de tokens da API.',
-     'Circuit breaker nas chamadas externas, cache Redis de câmeras e timeout por mensagem com rota própria de reprocesso.',
-     'Logs JSON rotativos como fonte única das métricas no Grafana — sem instrumentação paralela para manter.'
-   ],
-   tech:['Go 1.25','RabbitMQ','Object Storage (OCI)','Redis','MQTT','Circuit breaker','Grafana','Docker']},
-
-  {kind:'prod', f:['ia','integration'], tag:'controle de acesso · setor público', badge:'3 serviços',
-   t:'FaceGuard — controle de acesso por reconhecimento facial',
-   sub:'Suíte de três serviços em Go sobre nuvem · rede pública de ensino',
-   d:'Três serviços que sustentam o controle de acesso por reconhecimento facial em uma rede pública de ensino: ingestão das capturas das câmeras, cadastro dos servidores na watch list e devolução dos reconhecimentos ao sistema de gestão do órgão.',
-   bul:[
-     '<b>Ingestão</b> — consumer de fila em nuvem disparado por evento de storage: concorrência configurável por réplica, visibility timeout calculado para o lote e comando de <i>replay</i> que relê o storage por prefixo e período para recuperar o que caiu na fila morta.',
-     '<b>Cadastro</b> — aplicação web que valida o servidor na base oficial do órgão e faz o vínculo automático na watch list do facial: sessão por cookie assinado com HMAC, rate limit por IP em janela deslizante e SQLite puro Go (sem cgo, binário estático).',
-     '<b>Devolução</b> — webhook que recebe os reconhecimentos da plataforma facial, descarta o que não é match e entrega ao sistema de gestão com token OAuth2 cacheado em Redis; falha transitória vai para retry com atraso, falha de validação vai direto para a fila morta.',
-     'Escala por composição: vazão total = réplicas × concorrência, ajustada por variável de ambiente sem tocar no código.'
-   ],
-   tech:['Go 1.25','Azure Blob Storage','Azure Queue + Event Grid','OAuth2','Redis','SQLite','Docker Compose','Grafana']},
-
-  {kind:'prod', f:['data','integration'], tag:'coletores & BI', badge:'reescrita Python → Go',
-   t:'VisionSync — coletores de vigilância para BI',
-   sub:'Jobs em lote · APIs de videomonitoramento e facial → MySQL',
-   d:'Família de coletores que materializa em MySQL os dados de plataformas de videomonitoramento e reconhecimento facial para consumo em BI, mais o serviço que consolida os indicadores de diretoria. Cada job executa, grava, registra o desfecho e sai — o agendamento é externo.',
-   bul:[
-     '<b>Disciplina de sessão</b>: uma sessão por execução, identificada por UUID derivado do nome do projeto, sessões órfãs podadas na inicialização e encerramento garantido no shutdown. Resolveu o acúmulo de sessões anônimas no servidor facial.',
-     '<b>Configuração incompleta agora falha cedo</b>: a versão anterior autenticava com credencial vazia, recebia 401 e encerrava com código 0 — cron e orquestrador viam sucesso. Hoje a validação lista todos os problemas no boot e sai com código diferente de zero.',
-     'Token redigido em todo o pipeline de log e cache de token compartilhado entre execuções.',
-     '<b>Consolidação de indicadores</b>: agregações anual, mensal e semanal por cliente executadas em paralelo com limite de concorrência, tabelas de histórico e carga incremental apenas do período corrente.'
-   ],
-   tech:['Go','MySQL','APIs de VMS','APIs de reconhecimento facial','Fila em nuvem','Redis','Docker']},
-
-  {kind:'prod', f:['alerts','data'], tag:'orquestração de alertas', badge:'envio bulk',
-   t:'AlertMail — relatórios de alerta por e-mail',
-   sub:'Serviço Go · MySQL → SMTP em conexão única',
-   d:'Consolida os alertas de cada cliente a partir do MySQL e entrega relatórios em texto e HTML aos destinatários corretos, resolvendo grupo de usuários, destinatários padrão e duplicidades antes de enviar.',
-   bul:[
-     '<b>Envio em bulk</b>: todas as mensagens saem por uma única conexão SMTP reutilizada, eliminando o handshake TLS por destinatário e derrubando o tempo total de entrega.',
-     'Validação de e-mail em duas camadas — sintaxe e <b>consulta MX com cache por domínio</b> — antes de gastar conexão com endereço inválido.',
-     'Deduplicação por destinatário: quem atende vários clientes recebe um relatório consolidado, não um e-mail por cliente.',
-     'Agendamento recarregado a cada execução, cache de execuções em disco e API HTTP para forçar envio, consultar status e inspecionar o cache.',
-     'Logger JSON estruturado com rotação própria por tamanho e fuso de São Paulo fixado.'
-   ],
-   tech:['Go','MySQL','SMTP','Templates HTML','REST','Docker','CI/CD']},
-
-  {kind:'prod', f:['infra','integration'], tag:'infra & automação', badge:'cron + API',
-   t:'CronDock — agendador de containers',
-   sub:'API REST Go · execução única garantida por imagem',
-   d:'Serviço que agenda a execução de imagens Docker por intervalo ou expressão cron através de uma API REST, garantindo que nunca exista mais de uma instância da mesma imagem rodando ao mesmo tempo.',
-   bul:[
-     '<b>Controle de instância única por imagem</b>: execução sobreposta é a causa clássica de um job de backup corromper o próprio resultado — aqui ela é impossível por construção.',
-     'CRUD completo das tarefas via API REST, com persistência das agendas e recarga no boot.',
-     'Dois modos de agendamento no mesmo modelo: intervalo em minutos (compatibilidade) e <b>expressão cron</b>, com o próximo disparo calculado e exposto na API.',
-     'Acompanhamento do status dos containers em execução, health check e graceful shutdown.'
-   ],
-   tech:['Go','Gin','Docker Engine API','cron','REST','Docker Compose']},
-
-  {kind:'prod', f:['observ','data'], tag:'monitoramento em tempo real', badge:'20 mil eventos/min',
-   t:'EventPulse — contagem de eventos em tempo real',
-   sub:'Alta concorrência · eventos → tabela de contagem',
-   d:'Aplicação de monitoramento que recebe um fluxo contínuo de eventos, calcula a contagem e armazena o resultado em uma tabela de contagem.',
-   bul:[
-     '<b>Mais de 20 mil eventos por minuto</b> processados de forma contínua.',
-     '<b>2.000 conexões simultâneas</b> sustentadas pela aplicação.',
-     'Contagem calculada em tempo real e gravada em uma <b>tabela de contagem</b> dedicada.'
-   ],
-   tech:['Eventos em tempo real','Alta concorrência','Tabela de contagem']},
-
-  {kind:'prod', f:['infra','observ'], tag:'infraestrutura & eventos', badge:'infra completa',
-   t:'EventControl — controle de eventos e infraestrutura',
-   d:'Aplicação para controle de milhares de eventos, entregue junto com toda a infraestrutura de suporte, criada para sustentá-la.',
-   tech:['Eventos em tempo real','Infraestrutura']},
-
-  /* ---------- capacidades / arquiteturas ilustrativas ---------- */
-  {kind:'cap', f:['alerts','integration'], tag:'orquestração de alertas', badge:'multicanal',
-   t:'AlertHub — central de alertas multicanal',
-   d:'Plataforma onde se cadastra acesso de WhatsApp, e-mail e Telegram e se gera um endpoint. Esse endpoint é reutilizado em qualquer integração para disparar alertas de forma segura e rápida.',
-   tech:['Go','WhatsApp API','Telegram','SMTP','Webhook']},
-  {kind:'cap', f:['observ','alerts'], tag:'observabilidade', badge:'auditoria',
-   t:'TraceOps — observabilidade fim a fim',
-   d:'Camada de logs e alertas proativos: logs em JSON centralizados no Grafana, métricas no Prometheus e retenção temporária no ClickHouse. Alerta em tela do cliente (WebSocket) casado com alerta no WhatsApp — tudo auditável.',
+   d:'Projeto fictício de plataforma que transforma consulta SQL em endpoint REST autenticado, com conexão cadastrada pelo usuário, endpoint versionado e cache.',
+   bul:['Autenticação segregada por domínio de confiança e segredos distintos.','Credenciais cifradas em repouso com <b>AES-256-GCM</b> e rotação de chaves.','Cache em Redis, jobs agendados, exportação e webhooks.'],
+   tech:['Go','PostgreSQL','MySQL','ClickHouse','MongoDB','Redis','JWT','Docker']},
+  {kind:'cap', f:['ia','integration'], tag:'arquitetura fictícia · visão computacional', badge:'estudo',
+   t:'Ingestão de imagens em tempo real',
+   sub:'Consumidor Go · fila → object storage → API de IA',
+   d:'Projeto fictício de ponte entre fila de capturas, object storage e serviço de visão computacional, com réplicas processando imagens em paralelo.',
+   bul:['Retry com TTL, reprocessamento e dead-letter.','Validação e estabilização do arquivo antes do envio.','Circuit breaker e cache de sessão compartilhado.'],
+   tech:['Go','RabbitMQ','Object Storage','Redis','MQTT','Docker']},
+  {kind:'cap', f:['alerts','data'], tag:'arquitetura fictícia · alertas', badge:'estudo',
+   t:'Relatórios de alerta por e-mail',
+   sub:'Serviço Go · banco relacional → SMTP',
+   d:'Projeto fictício que consolida alertas e entrega relatórios em texto e HTML aos destinatários corretos, sem duplicidades.',
+   bul:['Envio em lote por conexão SMTP reutilizada.','Validação de e-mail com consulta MX em cache.','Deduplicação por destinatário.'],
+   tech:['Go','MySQL','SMTP','Templates HTML','REST','Docker']},
+  {kind:'cap', f:['infra','integration'], tag:'arquitetura fictícia · automação', badge:'estudo',
+   t:'Agendador de containers',
+   sub:'API REST Go · execução única garantida',
+   d:'Projeto fictício de serviço que agenda imagens Docker por intervalo ou cron, garantindo uma única instância por imagem.',
+   bul:['Controle de instância única por imagem.','CRUD de tarefas e recarga no boot.','Health check e graceful shutdown.'],
+   tech:['Go','Docker Engine API','cron','REST','Docker Compose']},
+  {kind:'cap', f:['alerts','integration'], tag:'arquitetura fictícia · alertas', badge:'multicanal',
+   t:'Central de alertas multicanal',
+   d:'Plataforma fictícia onde canais de mensageria e e-mail geram um endpoint reutilizável para disparar alertas com segurança.',
+   tech:['Go','Mensageria','SMTP','Webhook']},
+  {kind:'cap', f:['observ','alerts'], tag:'arquitetura fictícia · observabilidade', badge:'auditoria',
+   t:'Observabilidade fim a fim',
+   d:'Camada fictícia de logs e alertas: logs JSON centralizados, métricas, retenção temporária e trilha de auditoria.',
    tech:['Grafana','Prometheus','Promtail','ClickHouse','WebSocket']},
-  {kind:'cap', f:['integration'], tag:'integrações', badge:'+200 entregues',
-   t:'IntegraHub — integrações sob demanda',
-   d:'Mais de 50 integrações entregues, do micro ao macro: APIs externas, web scraping, mensageria e sincronização de bancos. Foco em relatórios web seguros e otimizados que automatizam o dia a dia.',
+  {kind:'cap', f:['integration'], tag:'arquitetura fictícia · integrações', badge:'estudo',
+   t:'Integrações sob demanda',
+   d:'Estudos fictícios de integração: APIs externas, web scraping, mensageria e sincronização de bancos com relatórios web seguros.',
    tech:['Go','Python','Web scraping','MQTT','REST']},
-  {kind:'cap', f:['ia','infra'], tag:'hardware + software', badge:'edge',
-   t:'EdgeLink — micro apps locais e hardware',
-   d:'Aplicativos que rodam localmente para diversos clientes, conectando hardware a softwares personalizados para controle e análise — a ponte entre o dispositivo físico e a inteligência do sistema.',
+  {kind:'cap', f:['ia','infra'], tag:'arquitetura fictícia · hardware + software', badge:'edge',
+   t:'Micro apps locais e hardware',
+   d:'Aplicativos fictícios que rodam localmente e conectam hardware a software de controle e análise.',
    tech:['Go','Python','MQTT','SQLite']}
 ];
 const grid = document.getElementById('projGrid');
-const kindLabel = {prod:'produção', cap:'capacidade'};
+const kindLabel = {prod:'produção', cap:'fictício'};
 let curFilter = 'all';
 const openCards = new Set();   // índices dos cards expandidos (sobrevive à troca de filtro e de idioma)
 function renderProjects(filter=curFilter){
@@ -1360,26 +1261,18 @@ document.getElementById('filters').addEventListener('click',e=>{
    ATUAÇÃO — frentes de trabalho
    ============================================================ */
 const areas = [
-  {t:'Bridgefy', d:'Participação no desenvolvimento das três versões da plataforma.',
-   items:['<b>3</b> versões']},
-  {t:'Data', d:'Aplicações de integração entregues por cliente e por versão, com dashboards de monitoramento.',
-   items:['<b>9</b> aplicações','<b>6</b> clientes','<b>3</b> versões']},
-  {t:'Connect', d:'Desenvolvimento e sustentação dos conectores de placas e faces, com evolução dos fluxos de processamento, do tratamento de mensagens e da confiabilidade das integrações.',
-   items:['<b>3</b> aplicações','<b>2</b> integradores de faces','SFTP','Motor facial']},
-  {t:'Orquestrador de alertas', d:'Desenvolvimento e evolução do orquestrador, integrando os fluxos de processamento e a comunicação entre serviços.',
-   items:['Fluxos de processamento','Comunicação entre serviços']},
-  {t:'Integrações externas e institucionais', d:'Integrações com órgãos e sistemas institucionais, do desenho dos endpoints ao envio de matches.',
-   items:['<b>3</b> órgãos integrados','<b>5</b> frentes de integração','Endpoints entre sistemas']},
-  {t:'Plataforma e infraestrutura de dados', d:'Banco de dados e integrador de dados para um órgão estadual, e plataforma de cadastro desenvolvida em dupla.',
-   items:['<b>3</b> entregas','Plataforma de cadastro','Banco de dados','Integrador de dados']},
-  {t:'Dashboards e monitoramento', d:'Apoio à criação das soluções de monitoramento dos clientes.',
-   items:['<b>2</b> soluções de monitoramento','Dashboards dos <b>9</b> projetos Data']},
-  {t:'Provas de conceito', d:'Protótipos para validar a ideia antes de investir, alguns evoluídos para produção.',
-   items:['<b>4</b> provas de conceito','<b>2</b> para clientes','Tempo real com SSE']},
-  {t:'Automações e integrações internas', d:'Rotinas operacionais automatizadas e ferramentas para o time.',
-   items:['Envio automático de e-mails','Integrações entre sistemas internos','Automação de rotinas','App interna de chamados para o Suporte']},
-  {t:'Sustentação e evolução', live:'contínuo', d:'Correção, investigação e manutenção das aplicações em produção, com foco em confiabilidade e continuidade operacional.',
-   items:['Correção de erros','Investigação de problemas técnicos','Manutenção em produção','Tratamento de falhas','Melhorias de confiabilidade']}
+  {t:'Plataformas de dados', d:'Estudos fictícios de APIs de dados, dashboards e materialização de consultas.',
+   items:['APIs REST','Cache','Dashboards']},
+  {t:'Integrações orientadas a eventos', d:'Estudos fictícios de mensageria, filas, retry e dead-letter.',
+   items:['RabbitMQ','MQTT','Webhooks']},
+  {t:'Alertas e notificações', d:'Estudos fictícios de orquestração de alertas multicanal com deduplicação.',
+   items:['E-mail','Mensageria','Auditoria']},
+  {t:'Observabilidade', d:'Logs estruturados, métricas e alertas proativos em cenários fictícios.',
+   items:['Grafana','Prometheus','Logs JSON']},
+  {t:'Provas de conceito', d:'Protótipos fictícios para validar ideias de arquitetura antes de investir.',
+   items:['Tempo real com SSE','APIs','Workers']},
+  {t:'Sustentação e evolução', live:'contínuo', d:'Correção, investigação e manutenção com foco em confiabilidade.',
+   items:['Correção de erros','Investigação técnica','Melhorias de confiabilidade']}
 ];
 function renderAreas(){
   document.getElementById('areas').innerHTML = areas.map(a=>`
@@ -1415,11 +1308,11 @@ const practices = [
   {ic:'loop',t:'Pipelines automatizados',
    l:['<b>Build, testes e empacotamento</b> em Docker a cada Pull Request.','<b>Mesmo artefato</b> promovido da homologação à produção, sem recompilar.','Release por tag versionada e deploy automatizado.']},
   {ic:'flask',t:'Testes automatizados',
-   l:['Testes e análise estática no Pull Request; testes de integração em homologação.','<b>Falha cedo</b>: configuração inválida derruba o boot, não a produção.','Menos regressão chegando ao cliente.']},
+   l:['Testes e análise estática no Pull Request; testes de integração em homologação.','<b>Falha cedo</b>: configuração inválida derruba o boot, não a produção.','Menos regressão chegando ao usuário final.']},
   {ic:'layers',t:'Gestão de projetos, do pequeno ao grande',
-   l:['Do micro app local a plataformas com <b>várias versões e clientes</b>.','Escopo dividido em entregas incrementais.','Acompanhamento do desenvolvimento à sustentação.']},
+   l:['Do micro app local a plataformas com <b>várias versões e integrações</b>.','Escopo dividido em entregas incrementais.','Acompanhamento do desenvolvimento à sustentação.']},
   {ic:'chat',t:'Comunicação proativa e transparente',
-   l:['Status, riscos e prazos avisados <b>antes de virarem problema</b>.','Reuniões técnicas para alinhar requisitos e esclarecer dúvidas.','Apresentação das funcionalidades e soluções entregues ao cliente.']},
+   l:['Status, riscos e prazos avisados <b>antes de virarem problema</b>.','Reuniões técnicas para alinhar requisitos e esclarecer dúvidas.','Apresentação das funcionalidades e soluções entregues.']},
   {ic:'worker',t:'Colaboração técnica',
    l:['Apoio técnico aos demais desenvolvedores.','Análise conjunta de problemas e integração entre sistemas.','Evolução das práticas de Git e de versionamento.']},
   {ic:'shield',t:'Confiabilidade em produção',
@@ -1438,39 +1331,19 @@ firstPaint = false;
 I18N.onChange(renderPractices);
 
 /* ============================================================
-   CLIENTES
-   ============================================================ */
-const clients=[
-  {g:'PRF',n:'Polícia Rodoviária Federal',s:'setor público federal'},
-  {g:'PM',n:'Polícia Militar do RS',s:'segurança pública'},
-  {g:'PC',n:'PROCERGS',s:'TI do Estado do RS'},
-  {g:'SE',n:'SEDUC',s:'educação — RS'},
-  {g:'+',n:'Setor privado',s:'diversos clientes'}
-];
-const cel=document.getElementById('clients');
-function renderClients(){
-  cel.innerHTML='';
-  clients.forEach(c=>{
-    const d=document.createElement('div'); d.className='client';
-    d.innerHTML=`<div class="glyph">${c.g}</div><div class="ct"><b>${T(c.n)}</b><small>${T(c.s)}</small></div>`;
-    cel.appendChild(d);
-  });
-}
-renderClients();
-I18N.onChange(renderClients);
-
-/* ============================================================
    TIMELINE
    ============================================================ */
 const tl=[
-  {now:true,when:'mar 2024 — atual',org:'DGT Tecnologia · Estância Velha, RS',t:'Desenvolvedor Back-End Pleno',
-   d:'Desenvolvimento back-end de sistemas orientados a eventos em Go e Python, com integrações, mensageria e automação. Atuação também em DevOps (Docker, Kubernetes) e front-end conforme a necessidade. Entrega com Git flow, pipelines CI/CD e testes automatizados, apoia tecnicamente o time e participa de reuniões técnicas com clientes.'},
+  {now:true,when:'nov 2026 — atual',org:'DGT Tecnologia · RS',t:'Desenvolvedor Back End Pleno 2',
+   d:'Desenvolvimento de software com foco em back end e integrações em Go e Python, sistemas orientados a eventos, mensageria e automação. Atuação de tech lead em entregas críticas, apoio técnico ao time e reuniões técnicas para traduzir requisitos em solução.'},
+  {when:'mar 2024 — out 2026',org:'DGT Tecnologia · RS',t:'Desenvolvedor Back End Pleno',
+   d:'Desenvolvimento back-end, integrações, DevOps com Docker e Kubernetes, Git flow, pipelines CI/CD e testes automatizados.'},
   {when:'mai 2023 — mar 2024',org:'DGT Tecnologia',t:'Analista de Desenvolvimento de Sistema Pleno',
-   d:'Integrações de API, automação de dados e tarefas, containerização com Docker/Portainer, filas de mensagens e arquitetura de banco de dados.'},
+   d:'Integrações de API, automação de dados e tarefas, containerização, filas de mensagens e arquitetura de banco de dados.'},
   {when:'out 2022 — mai 2023',org:'DGT Tecnologia',t:'Analista de Sistema Júnior',
-   d:'Desenvolvimento, documentação técnica, automação de processos, integração de sistemas (APIs) e suporte à equipe de implantação.'},
-  {when:'out 2021 — mai 2022',org:'TK Elevator · Guaíba, RS',t:'Estágio — Programação CNC / Data Science',
-   d:'Automação de tarefas (Python, VBA, SAP, Power BI), gestão de bancos de dados e processos automatizados de alto nível (microsserviços).'}
+   d:'Desenvolvimento, documentação técnica, automação de processos e integração de sistemas.'},
+  {when:'2018 — 2021',org:'Consultoria e projetos próprios',t:'Consultor de Software / Desenvolvedor Back End',
+   d:'Construção de back end de sistemas, pequenas arquiteturas integradas a bancos de dados e fluxos de eventos, módulos de compras e cadastros.'}
 ];
 const tlEl=document.getElementById('timeline');
 function renderTimeline(){
@@ -1543,8 +1416,8 @@ const BRAND = {
   'Docker':{t:'Dk',c:'#2496ED'},'Kubernetes':{t:'K8',c:'#326CE5'},'Docker Compose':{t:'Dc',c:'#2496ED'},
   'Portainer':{t:'Po',c:'#13BEF9',d:1},'CI/CD':{t:'CI',c:'#22C55E'},'AWS':{t:'AWS',c:'#FF9900',d:1,fs:6},
   'Azure':{t:'Az',c:'#0078D4'},'Oracle Cloud':{t:'OCI',c:'#F80000',fs:6},'Google Cloud':{t:'GC',c:'#4285F4'},
-  'Power BI':{t:'BI',c:'#F2C811',d:1},'Google Data Studio':{t:'DS',c:'#4285F4'},'Klipfolio':{t:'Kf',c:'#0B8A00'},
-  'FindFace':{t:'FF',c:'#A855F7'},'Reconhecimento facial':{t:'RF',c:'#A855F7'},'OCR':{t:'OCR',c:'#38BDF8',d:1,fs:6},
+  'Power BI':{t:'BI',c:'#F2C811',d:1},'Google Data Studio':{t:'DS',c:'#4285F4'},
+  'Reconhecimento facial':{t:'RF',c:'#A855F7'},'OCR':{t:'OCR',c:'#38BDF8',d:1,fs:6},
   'Web scraping':{t:'Sc',c:'#22C55E'},
   'Vercel':{t:'▲',c:'#111111'},'Netlify':{t:'Nf',c:'#00C7B7',d:1},'Cloudflare':{t:'CF',c:'#F38020'},
   'Supabase':{t:'Sb',c:'#3ECF8E',d:1},'Blob Storage':{t:'Bl',c:'#7C3AED'},'HostGator':{t:'HG',c:'#005F86'},
@@ -1553,8 +1426,8 @@ const BRAND = {
   'Testes automatizados':{t:'✓',c:'#34D399',d:1},'Homologação / staging':{t:'HM',c:'#FBBF24',d:1},
   'Releases versionadas':{t:'v',c:'#A855F7'},
   'IBM DB2':{t:'DB2',c:'#0F62FE',fs:6.5},
-  'Zabbix API':{t:'Zb',c:'#D40000'},'Digifort API':{t:'Df',c:'#0B5FA5'},'IPX API':{t:'IPX',c:'#64748B',fs:6},
-  'FindFace Multi API':{t:'FF',c:'#A855F7'},'API de placas':{t:'PL',c:'#0EA5E9'}
+  
+  
 };
 document.querySelectorAll('.stack-card .chip').forEach(chip=>{
   let label='';
