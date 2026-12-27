@@ -2,7 +2,7 @@
 
 Portfólio interativo + currículo profissional de um **Desenvolvedor de Software** (back end e integrações, Go · Python), com foco em sistemas orientados a eventos, mensageria e observabilidade.
 
-> **Todos os projetos exibidos são fictícios e ilustrativos**, criados como estudo de arquitetura. Nenhum representa cliente, empregador, produto interno ou sistema real.
+> **As arquiteturas exibidas são baseadas em experiência real de produção, anonimizadas por confidencialidade**: nomes de clientes, órgãos, produtos e métricas internas foram removidos ou generalizados. O que está aqui é o desenho da solução e as decisões técnicas — sem expor nenhum sistema real. Projetos de código aberto linkados são públicos de verdade.
 
 > Feito em **HTML + CSS + JavaScript puro** — sem frameworks, sem dependências externas, sem build.
 > Funciona só abrindo o arquivo no navegador ou hospedando no GitHub Pages.

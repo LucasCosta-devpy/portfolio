@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Lucas Costa — Desenvolvedor de Software</title>
-<meta name="description" data-i18n-attr="content" content="Portfólio de Lucas dos Santos Costa — desenvolvedor de software especializado em back end, integrações, sistemas orientados a eventos, mensageria e observabilidade (Go + Python). Projetos exibidos são fictícios e ilustrativos." />
+<meta name="description" data-i18n-attr="content" content="Portfólio de Lucas dos Santos Costa — desenvolvedor de software especializado em back end, integrações, sistemas orientados a eventos, mensageria e observabilidade (Go + Python). Arquiteturas baseadas em experiência real de produção, anonimizadas por confidencialidade." />
 <style>
 /* ============================================================
    TOKENS — telemetry console
@@ -863,14 +863,14 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
     <div class="sec-head reveal">
       <div class="eyebrow">projetos</div>
       <h2>Arquiteturas que projetei para demonstrar capacidade.</h2>
-      <p data-i18n>Todos os projetos abaixo são <b>fictícios e ilustrativos</b>, criados como estudo de arquitetura. Nenhum representa cliente, empregador, produto interno ou sistema real.</p>
+      <p data-i18n>As arquiteturas abaixo são <b>baseadas em experiência real de produção, anonimizadas por confidencialidade</b>: nomes de clientes, órgãos, produtos e métricas internas foram removidos ou generalizados. O que está aqui é o desenho da solução e as decisões técnicas — sem expor nenhum sistema real.</p>
     </div>
 
     <!-- FLAGSHIP: interactive pipeline -->
     <div class="flagship reveal">
       <div class="flag-top">
         <div>
-          <div class="tag">// arquitetura ilustrativa · event-driven</div>
+          <div class="tag">// experiência real · anonimizado · event-driven</div>
           <h3>Pipeline de visão computacional</h3>
           <p data-i18n>Arquitetura orientada a eventos que recebe imagens de múltiplas fontes, distribui por filas e entrega a um serviço de IA. Ilustra um desafio de <b>engenharia de fluxo</b>: processar imagens em alto volume com confiabilidade. Clique em cada estágio para ver o que acontece.</p>
         </div>
@@ -911,8 +911,8 @@ footer{border-top:1px solid var(--line-soft);padding:34px 0;margin-top:20px}
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="eyebrow">atuação</div>
-      <h2>Frentes de estudo e capacidade técnica.</h2>
-      <p>Frentes em que atuo e estudo — os exemplos desta seção são fictícios e ilustrativos, sem cliente ou empregador representado.</p>
+      <h2>Frentes de atuação e capacidade técnica.</h2>
+      <p>Frentes em que atuo — os exemplos desta seção são baseados em experiência real e anonimizados por confidencialidade, sem cliente ou empregador representado.</p>
     </div>
     <div class="ledger reveal" id="areas" data-i18n-skip></div>
   </div>
@@ -1129,7 +1129,7 @@ flowNodes.forEach((n,i)=>{
 });
 
 /* ============================================================
-   PIPELINE interativo (fictício)
+   PIPELINE interativo (anonimizado)
    ============================================================ */
 const stages = [
   {ic:'upload',t:'Upload Gateway',h:'entrada · SFTP / API',d:'Recebe imagens de sistemas externos e câmeras. Faz a validação inicial: formato, tamanho e integridade antes de qualquer processamento.',l:['Validação de formato e integridade','Recepção via SFTP ou API','Barreira contra payloads inválidos']},
@@ -1170,31 +1170,31 @@ I18N.onChange(()=>{ buildPipe(); selStage(curStage); });
    PROJETOS
    ============================================================ */
 const projects = [
-  {kind:'cap', f:['alerts','data','integration'], tag:'código aberto · monitoramento em tempo real', badge:'GitHub',
+  {kind:'prod', f:['alerts','data','integration'], tag:'código aberto · monitoramento em tempo real', badge:'GitHub',
    t:'Mercado autônomo — monitoramento de compras',
    sub:'API Go · eventos → regras de alerta → notificações',
    d:'Projeto público de estudo: recebe eventos de compra, acesso e câmera, aplica regras de alerta (valor alto, fora de horário, duplicidade) e dispara notificações, com métricas e diagrama de arquitetura no repositório.',
    link:'https://github.com/LucasCosta-devpy/mercado-autonomo', linkLabel:'ver código no GitHub ↗',
    tech:['Go','REST','Webhooks','Docker']},
-  {kind:'cap', f:['data','integration'], tag:'arquitetura · plataforma de dados', badge:'estudo',
+  {kind:'cap', f:['data','integration'], tag:'arquitetura · plataforma de dados', badge:'anonimizado',
    t:'DataGate — dados self-service',
    sub:'API Go multi-tenant · SQL → endpoint REST',
    d:'Plataforma que transforma consulta SQL em endpoint REST autenticado, com conexão cadastrada pelo usuário, endpoint versionado e cache.',
    bul:['Autenticação segregada por domínio de confiança e segredos distintos.','Credenciais cifradas em repouso com <b>AES-256-GCM</b> e rotação de chaves.','Cache em Redis, jobs agendados, exportação e webhooks.'],
    tech:['Go','PostgreSQL','MySQL','ClickHouse','MongoDB','Redis','JWT','Docker']},
-  {kind:'cap', f:['ia','integration'], tag:'arquitetura · visão computacional', badge:'estudo',
+  {kind:'cap', f:['ia','integration'], tag:'arquitetura · visão computacional', badge:'anonimizado',
    t:'Ingestão de imagens em tempo real',
    sub:'Consumidor Go · fila → object storage → API de IA',
    d:'Ponte entre fila de capturas, object storage e serviço de visão computacional, com réplicas processando imagens em paralelo.',
    bul:['Retry com TTL, reprocessamento e dead-letter.','Validação e estabilização do arquivo antes do envio.','Circuit breaker e cache de sessão compartilhado.'],
    tech:['Go','RabbitMQ','Object Storage','Redis','MQTT','Docker']},
-  {kind:'cap', f:['alerts','data'], tag:'arquitetura · alertas', badge:'estudo',
+  {kind:'cap', f:['alerts','data'], tag:'arquitetura · alertas', badge:'anonimizado',
    t:'Relatórios de alerta por e-mail',
    sub:'Serviço Go · banco relacional → SMTP',
    d:'Serviço que consolida alertas e entrega relatórios em texto e HTML aos destinatários corretos, sem duplicidades.',
    bul:['Envio em lote por conexão SMTP reutilizada.','Validação de e-mail com consulta MX em cache.','Deduplicação por destinatário.'],
    tech:['Go','MySQL','SMTP','Templates HTML','REST','Docker']},
-  {kind:'cap', f:['infra','integration'], tag:'arquitetura · automação', badge:'estudo',
+  {kind:'cap', f:['infra','integration'], tag:'arquitetura · automação', badge:'anonimizado',
    t:'Agendador de containers',
    sub:'API REST Go · execução única garantida',
    d:'Serviço que agenda imagens Docker por intervalo ou cron, garantindo uma única instância por imagem.',
@@ -1208,7 +1208,7 @@ const projects = [
    t:'Observabilidade fim a fim',
    d:'Camada de logs e alertas: logs JSON centralizados, métricas, retenção temporária e trilha de auditoria.',
    tech:['Grafana','Prometheus','Promtail','ClickHouse','WebSocket']},
-  {kind:'cap', f:['integration'], tag:'arquitetura · integrações', badge:'estudo',
+  {kind:'cap', f:['integration'], tag:'arquitetura · integrações', badge:'anonimizado',
    t:'Integrações sob demanda',
    d:'APIs externas, web scraping, mensageria e sincronização de bancos com relatórios web seguros.',
    tech:['Go','Python','Web scraping','MQTT','REST']},
@@ -1218,7 +1218,7 @@ const projects = [
    tech:['Go','Python','MQTT','SQLite']}
 ];
 const grid = document.getElementById('projGrid');
-const kindLabel = {prod:'produção', cap:'fictício'};
+const kindLabel = {prod:'produção', cap:'anonimizado'};
 let curFilter = 'all';
 const openCards = new Set();   // índices dos cards expandidos (sobrevive à troca de filtro e de idioma)
 function renderProjects(filter=curFilter){
