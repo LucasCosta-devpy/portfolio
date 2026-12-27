@@ -154,6 +154,17 @@ h1,h2,h3{margin:0;color:var(--ink-strong)}
   a{color:#111}
   .xp,.edu,.skgrp{break-inside:avoid}
 }
+@media(max-width:760px){
+  .toolbar-in{flex-wrap:wrap}
+  .tb-spacer{flex-wrap:wrap;justify-content:flex-end}
+  .lang button{min-width:34px;padding:0 8px}
+  .sheet{margin:14px 10px}
+  .cv-head{padding:24px 20px 20px}
+  .cv-head .name{font-size:1.65rem}
+  .cv-body{grid-template-columns:1fr}
+  .cv-main{order:-1;padding:22px 20px}
+  .cv-side{border-right:0;border-top:1px solid var(--line);padding:22px 20px}
+}
 </style>
 </head>
 <body>
@@ -195,6 +206,10 @@ h1,h2,h3{margin:0;color:var(--ink-strong)}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4a2 2 0 0 1 4 0v4"/></svg>
         linkedin.com/in/lucas-costa-24078
       </a>
+      <a href="https://github.com/LucasCosta-devpy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.2-.4 6.6-1.6 6.6-7.1a5.5 5.5 0 0 0-1.5-3.8 5.1 5.1 0 0 0-.1-3.8s-1.2-.4-4 1.5a13.7 13.7 0 0 0-7.4 0c-2.8-1.9-4-1.5-4-1.5a5.1 5.1 0 0 0-.1 3.8A5.5 5.5 0 0 0 3.4 8.4c0 5.5 3.4 6.8 6.6 7.1a3.4 3.4 0 0 0-1 2.6V22"/></svg>
+        github.com/LucasCosta-devpy
+      </a>
       <span>Estância Velha / Porto Alegre — RS</span>
     </div>
   </div>
@@ -205,28 +220,28 @@ h1,h2,h3{margin:0;color:var(--ink-strong)}
       <div class="blk">
         <h2>Competências</h2>
         <div class="skgrp"><b>Linguagens</b>
-          <div class="tags"><span>Go</span><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>ABAP</span><span>VBA</span><span>DAX</span></div>
+          <div class="tags"><span>Go</span><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span></div>
         </div>
         <div class="skgrp"><b>Mensageria &amp; tempo real</b>
           <div class="tags"><span>RabbitMQ</span><span>MQTT</span><span>WebSocket</span><span>Webhook</span><span>Event-driven</span></div>
         </div>
         <div class="skgrp"><b>DevOps, cloud &amp; entrega</b>
-          <div class="tags"><span>Docker</span><span>Kubernetes</span><span>Portainer</span><span>CI/CD</span><span>Git flow</span><span>Testes automatizados</span><span>AWS</span><span>Azure</span><span>Oracle Cloud</span><span>GCP</span></div>
+          <div class="tags"><span>Docker</span><span>Kubernetes</span><span>CI/CD</span><span>Git flow</span><span>Testes automatizados</span></div>
         </div>
         <div class="skgrp"><b>Deploy, hosting &amp; domínios</b>
-          <div class="tags"><span>Vercel</span><span>Netlify</span><span>Cloudflare</span><span>Supabase</span><span>Blob Storage</span><span>HostGator</span><span>GitHub Pages</span><span>DNS / SSL</span></div>
+          <div class="tags"><span>Vercel</span><span>Cloudflare</span><span>Supabase</span><span>GitHub Pages</span><span>DNS / SSL</span></div>
         </div>
         <div class="skgrp"><b>Observabilidade</b>
-          <div class="tags"><span>Grafana</span><span>Prometheus</span><span>Promtail</span><span>ClickHouse</span><span>Zabbix</span></div>
+          <div class="tags"><span>Grafana</span><span>Prometheus</span><span>Promtail</span><span>ClickHouse</span></div>
         </div>
         <div class="skgrp"><b>Bancos de dados</b>
-          <div class="tags"><span>PostgreSQL</span><span>Oracle</span><span>IBM DB2</span><span>MySQL</span><span>SQL Server</span><span>MongoDB</span><span>Redis</span><span>ElasticSearch</span></div>
+          <div class="tags"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>ClickHouse</span></div>
         </div>
         <div class="skgrp"><b>Front-end</b>
           <div class="tags"><span>HTML/CSS</span><span>JavaScript</span><span>TypeScript</span></div>
         </div>
         <div class="skgrp"><b>Dados, BI &amp; IA</b>
-          <div class="tags"><span>Power BI</span><span>Data Studio</span><span>Visão computacional</span><span>OCR</span><span>Web scraping</span></div>
+          <div class="tags"><span>Power BI</span><span>Visão computacional</span><span>OCR</span><span>Web scraping</span></div>
         </div>
       </div>
 
@@ -312,12 +327,14 @@ h1,h2,h3{margin:0;color:var(--ink-strong)}
       </div>
 
       <div class="blk">
-        <h2>Capacidades demonstradas em estudos fictícios</h2>
+        <h2>Capacidades demonstradas em estudos</h2>
+        <p class="summary" style="font-size:.85rem;margin-bottom:10px">Estudos fictícios e ilustrativos, sem cliente ou empregador representado. Código aberto em github.com/LucasCosta-devpy.</p>
         <ul class="ach">
-          <li data-i18n>Estudo fictício de API em <b>Go</b> integrando múltiplos bancos de dados com segurança e dashboards dinâmicos.</li>
-          <li data-i18n>Estudo fictício de monitoramento com <b>visão computacional</b> e microsserviços em Python e Go.</li>
-          <li data-i18n>Estudos fictícios de integração e automação de bancos de dados via APIs e <b>web scraping</b>.</li>
-          <li data-i18n>Estudos fictícios de automação conectando <b>hardware a software</b> para controle e análise.</li>
+          <li data-i18n>API em <b>Go</b> integrando múltiplos bancos de dados com segurança e dashboards dinâmicos.</li>
+          <li data-i18n>Monitoramento com <b>visão computacional</b> e microsserviços em Python e Go.</li>
+          <li data-i18n>Integração e automação de bancos de dados via APIs e <b>web scraping</b>.</li>
+          <li data-i18n>Automação conectando <b>hardware a software</b> para controle e análise.</li>
+          <li data-i18n>Projeto público <b>mercado-autonomo</b> (Go): eventos, regras de alerta e métricas — código aberto no GitHub.</li>
         </ul>
       </div>
     </main>
